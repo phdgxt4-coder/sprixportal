@@ -1,0 +1,10 @@
+# نظام التشغيل والمحرر
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# مخرجات أدوات السحب والفحص
+info.txt
+network.txt

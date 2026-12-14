@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M2CQDRFD');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="بوابة SPRIX التعليمية — المواد التعليمية والاختبارات والشهادات لطلاب التعليم العام والتعليم الفني بالتعاون مع وزارة التربية والتعليم والتعليم الفني.">
+<title>بوابة SPRIX</title>
+<link rel="icon" type="image/x-icon" href="assets/media/images/favicon_sprix.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M2CQDRFD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#hub" data-i18n="body.skip-link">تخطَّ إلى المواد التعليمية</a>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-main">
+      <div class="header-row">
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/media/images/SPRIX_logo.png" alt="SPRIX">
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span class="brand-word" data-i18n="body.header.brand.qualifier">بوابة الطالب</span>
+        </a>
+        <img class="moete-mark" src="assets/media/images/MoETE_logo.png" alt="وزارة التربية والتعليم والتعليم الفني" data-i18n-attr="alt:body.header.moete.alt">
+      </div>
+      <div class="filters">
+        <div class="filter-options" role="radiogroup" aria-label="الصف الدراسي">
+          <button type="button" class="filter-pill" role="radio" id="grade-g10" data-grade="g10" aria-checked="true" tabindex="0"><span data-i18n="body.header.grade.g10">الصف الأول الثانوي</span></button>
+          <button type="button" class="filter-pill" role="radio" id="grade-g11" data-grade="g11" aria-checked="false" tabindex="-1"><span data-i18n="body.header.grade.g11">الصف الثاني الثانوي</span></button>
+        </div>
+        <span class="filter-divider" aria-hidden="true"></span>
+        <div class="filter-options" role="radiogroup" aria-label="نوع التعليم">
+          <button type="button" class="filter-pill" role="radio" id="type-public" data-type="public" aria-checked="true" tabindex="0"><span data-i18n="body.header.type.public">التعليم العام</span></button>
+          <button type="button" class="filter-pill" role="radio" id="type-technical" data-type="technical" aria-checked="false" tabindex="-1"><span data-i18n="body.header.type.technical">التعليم الفني</span></button>
+          <button type="button" class="filter-pill" role="radio" id="type-azhar" data-type="azhar" aria-checked="false" tabindex="-1"><span data-i18n="body.header.type.azhar">الأزهر</span></button>
+        </div>
+        <div class="lang-switch" id="langSwitch">
+          <span class="visually-hidden" id="langLabel" data-i18n="body.header.lang.label">اللغة</span>
+          <button type="button" class="lang-switch__btn" id="langToggle" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="langLabel langToggle">
+            <span id="langValue">العربية</span>
+            <svg class="lang-switch__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2h8L6 9.2z" fill="currentColor"/></svg>
+          </button>
+          <ul class="lang-switch__menu" id="langMenu" role="listbox" aria-labelledby="langLabel">
+            <li class="lang-switch__opt" role="option" id="langOptAr" data-lang="ar" aria-selected="true" tabindex="-1">العربية</li>
+            <li class="lang-switch__opt" role="option" id="langOptEn" data-lang="en" aria-selected="false" tabindex="-1">English</li>
+          </ul>
+        </div>
+        <p class="visually-hidden" role="status" id="filterStatus"></p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- NOTICES -->
+<section class="section section--canvas" aria-labelledby="notice-title">
+  <div class="container">
+    <div class="notice">
+      <div class="notice__head">
+        <h2 class="notice__title" id="notice-title" data-i18n="body.main.notice.title">الإشعارات</h2>
+        <button type="button" class="notice__toggle" id="noticeToggle" aria-expanded="false" aria-controls="noticeFrame">
+          <span id="noticeToggleText" data-i18n="body.main.notice.toggle.show">كل الإشعارات</span>
+          <svg class="notice__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.2h8L6 9.2z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="notice__body">
+        <!-- posts are rendered from assets/i18n/notice.json -->
+        <div class="notice__frame" id="noticeFrame">
+          <p class="notice__empty" id="noticeEmpty" data-i18n="body.main.notice.empty" hidden>لا توجد إشعارات حالياً</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEARNING HUB -->
+<section class="section section--canvas" id="hub" aria-label="مركز التعليم">
+  <div class="container hub">
+
+    <div class="panel" id="panel-g10-public">
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.ict">البرمجة وتكنولوجيا المعلومات</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-programming">منصة البرمجة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://me-portal.qureo.education/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.mock-exam">الاختبار التجريبي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://sprix-portal.com/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--magenta btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="textbook/student/ar.html" data-i18n="body.main.hub.card.button.textbook" data-i18n-attr="href:body.main.hub.card.link.textbook">عرض الكتاب</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="panel-g10-technical" hidden>
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.ict">البرمجة وتكنولوجيا المعلومات</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-programming">منصة البرمجة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://me-portal.qureo.education/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.mock-exam">الاختبار التجريبي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--magenta btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.textbook">عرض الكتاب</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="panel-g10-azhar" hidden>
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.ict">البرمجة وتكنولوجيا المعلومات</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-programming">منصة البرمجة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://me-portal.qureo.education/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.mock-exam">الاختبار التجريبي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://sprix-portal.com/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--magenta btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="textbook/student/ar.html" data-i18n="body.main.hub.card.button.textbook" data-i18n-attr="href:body.main.hub.card.link.textbook">عرض الكتاب</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="panel-g11-public" hidden>
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.ict">البرمجة وتكنولوجيا المعلومات</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.textbook">عرض الكتاب</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-programming">منصة البرمجة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://me-portal.qureo.education/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost btn--magenta" href="https://result.egy.programming-testing.com/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.finlit">التثقيف المالي</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.textbook">عرض الكتاب</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-finlit">منصة التعلّم</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://egy.app.spx-learning-square.com/login" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--magenta btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="panel-g11-azhar" hidden>
+      <div class="subject">
+        <h3 class="subject__name" data-i18n="body.main.hub.subject.ict">البرمجة وتكنولوجيا المعلومات</h3>
+        <div class="hub-grid">
+          <article class="card">
+            <div class="card__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.textbook">الكتاب الدراسي</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.textbook">عرض الكتاب</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.platform-programming">منصة البرمجة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="https://me-portal.qureo.education/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.test">الاختبار</p>
+            <div class="card__actions">
+              <span class="btn btn--ghost btn--off" aria-disabled="true" data-i18n="body.main.hub.card.button.login">تسجيل الدخول</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__logo"><img src="assets/media/images/TOFAS_logo.png" alt="TOFAS"></div>
+            <p class="card__role" data-i18n="body.main.hub.card.role.result">النتيجة والشهادة</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost btn--magenta" href="https://result.egy.programming-testing.com/" target="_blank" rel="noopener" data-i18n="body.main.hub.card.button.checkresult">تحقق من النتيجة</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TUTORIALS -->
+<section class="section section--canvas" aria-labelledby="tutorials-title">
+  <div class="container">
+    <div class="notice">
+      <div class="notice__head">
+        <h2 class="notice__title" id="tutorials-title" data-i18n="body.main.tutorials.title">دروس حول الواجهة</h2>
+      </div>
+      <div class="notice__body">
+        <div class="tutorials">
+          <article class="tutorial">
+            <img class="tutorial__logo" src="assets/media/images/SPRIX_LEARNING_logo.png" alt="SPRIX LEARNING">
+            <video controls preload="none" poster="assets/media/images/QUERO_interface_tutorial_thumbnail.png" class="tutorial-video-player">
+              <source src="assets/media/videos/QUERO_interface_tutorial.mp4" type="video/mp4">
+              <span data-i18n="body.main.tutorials.video-unsupported">متصفحك لا يدعم علامة الفيديو.</span>
+            </video>
+            <h3 data-i18n="body.main.tutorials.tutorial1.title">تحويل الإبداع إلى مهارة عملية</h3>
+            <p data-i18n="body.main.tutorials.tutorial1.body">مع SPRIX Learning، يحول الطلاب إبداعاتهم إلى مهارات ملموسة. من خلال لعبة قائمة على القصص، يتعلمون أساسيات البرمجة وفقًا لسرعتهم الخاصة، ويطورون التفكير المنطقي بينما يبنون محفظة فريدة لمستقبلهم.</p>
+            <img src="assets/media/images/QUERO_interface.png" alt="QUREO Interface" class="interface-screenshot">
+          </article>
+          <article class="tutorial">
+            <img class="tutorial__logo" src="assets/media/images/TOFAS_logo.png" alt="TOFAS">
+            <video controls preload="none" poster="assets/media/images/TOFAS_test_instruction_thumbnail.png" class="tutorial-video-player">
+              <source src="assets/media/videos/TOFAS_test_instruction.mp4" type="video/mp4">
+              <span data-i18n="body.main.tutorials.video-unsupported">متصفحك لا يدعم علامة الفيديو.</span>
+            </video>
+            <h3 data-i18n="body.main.tutorials.tutorial2.title">الغرض من TOFAS هو التصديق الموضوعي على مهاراتك في البرمجة</h3>
+            <p data-i18n="body.main.tutorials.tutorial2.body">TOFAS هو تقييم موحد يمنح شهادة رسمية لمهاراتك العملية في البرمجة، من اللغات المرئية إلى Python، ويوفر معيارًا واضحًا لخطواتك التالية.</p>
+            <video controls preload="none" poster="assets/media/images/TOFAS_explaination_thumbnail.png" class="tutorial-video-player">
+              <source src="assets/media/videos/TOFAS_explaination.mp4" type="video/mp4">
+              <span data-i18n="body.main.tutorials.video-unsupported">متصفحك لا يدعم علامة الفيديو.</span>
+            </video>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-actions">
+      <a class="btn btn--magenta btn--contact" href="contact-ar.html" data-i18n="body.footer.actions.contact">اتصل بنا هنا</a>
+      <a href="assets/documents/policy-and-terms/fees-and-payment-terms.pdf" target="_blank" rel="noopener" data-i18n="body.footer.actions.fees">الرسوم وشروط الدفع</a>
+    </div>
+    <div class="footer-rule" aria-hidden="true"></div>
+    <a class="footer-brand" href="https://sprix.inc/en/" target="_blank" rel="noopener">
+      <img src="assets/media/images/SPRIX_logo_white.png" alt="SPRIX">
+    </a>
+    <div class="footer-lines">
+      <p data-i18n="body.footer.company.address">مبنى إداري، كايرو فستيفال سيتي، القاهرة الجديدة، القاهرة، مصر</p>
+      <p><a href="mailto:info@sprix-egy.com" class="ltr">info@sprix-egy.com</a></p>
+      <p><span class="ltr">+20-15-1542-8949</span></p>
+    </div>
+    <p class="footer-legal"><span class="ltr">Copyright © SPRIX Inc. All Rights Reserved.</span></p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX MODAL -->
+<div id="mediaModal" class="modal" role="dialog" aria-modal="true" aria-label="Media viewer">
+  <div class="modal__content">
+    <button type="button" class="modal__close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal__media">
+      <video id="modalVideo" controls hidden>
+        <source id="modalVideoSource" src="" type="video/mp4">
+      </video>
+      <img id="modalImage" alt="" hidden>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
